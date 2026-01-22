@@ -1,0 +1,14 @@
+.om-hourly-grid{line-height:1.1;font-size:.8em}
+.om-wrap{display:flex;align-items:flex-start}
+.om-grid{display:grid;grid-template-columns:var(--om-label-width) repeat(var(--om-cols),minmax(var(--om-col-min),1fr));gap:.25em .45em;align-items:center}
+.om-cell{text-align:center}
+.om-label{text-align:left}
+.om-grid i{font-size:var(--om-icon-size)}
+
+.om-sun{margin-left:1.25em}
+.om-sun-table{border-collapse:collapse}
+.om-sun-table td{padding:.05em .35em;white-space:nowrap}
+.om-sun-table td:first-child{text-align:left}
+.om-sun-table td:last-child{text-align:right}
+.om-sun-title td{font-weight:bold;text-align:center;padding-bottom:0}
+.om-sun-gap td{padding:.3em 0}
